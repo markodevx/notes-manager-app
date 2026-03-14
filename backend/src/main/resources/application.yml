@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/notes_manager_app_db
+    username: postgres
+    password: asdf368#Dzxc
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: your-super-secret-key-change-this-to-a-long-random-string-with-at-least-32-characters
+    expiration-ms: 86400000
+    cookie-name: NOTES_APP_TOKEN
+
+cors:
+  allowed-origin: http://localhost:5173
+
+server:
+  port: 8080
