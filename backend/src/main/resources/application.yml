@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/notes_manager_app_db
     username: postgres
-    password: asdf368#Dzxc
+    password: password_here
 
   jpa:
     hibernate:
